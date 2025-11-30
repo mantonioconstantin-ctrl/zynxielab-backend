@@ -1,0 +1,12 @@
+{
+  "name": "zynxielab-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "stripe": "^12.0.0"
+  }
+}
